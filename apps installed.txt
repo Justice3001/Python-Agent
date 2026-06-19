@@ -1,0 +1,91 @@
+
+keep adding more here...
+
+
+installed already:
+lazyjournal
+lazygit
+lazydocker
+tldr
+eza
+tmux
+btop
+fzf
+zxoide
+topgrade
+yazi
+gh
+ollama
+starship
+tmux
+docker
+ripgrep
+uv
+sublime merge
+pnpm
+astrovim
+borg
+mpv
+restic
+rsync
+appimagelauncher
+snapper
+gitignore
+mise
+gitnr
+yaak
+lazysql
+opencode
+github co pilot
+gemini cli
+cladue code
+github cli
+sqlit
+mysql its using maria db
+resterm
+altair-bin
+pg-tuidfidf
+pgcli
+nytx broweser
+qute browser
+git dash
+gh-switch - GitHub Account Switcher
+cursor bin and cursor cli
+opencode
+openclaw
+codex
+kimi-cli
+atac
+zorg
+git-tig
+git delta
+qwen-code
+purple-bin
+pi agent
+cc-switch-bin
+sudo pacman -S duf dust dua-cli
+
+need to install:
+jupyter notebook this will be in browser
+marimo
+podman-tui
+cockpit tools
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
